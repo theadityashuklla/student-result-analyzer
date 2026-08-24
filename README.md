@@ -35,3 +35,35 @@ python student_result.py
 ## Author
 
 Aditya Kumar Shukla
+## Sample Output
+
+```text
+======================================
+      STUDENT RESULT ANALYZER      
+======================================
+Enter Student Name: Aditya Shukla
+
+Enter Marks for 5 Subjects (out of 100):
+Python: 85
+Data Science: 90
+Computer Networks: 78
+Java: 88
+Mathematics: 92
+
+--------------------------------------
+               REPORT CARD            
+--------------------------------------
+Name: Aditya Shukla
+--------------------------------------
+Python:             85 / 100
+Data Science:       90 / 100
+Computer Networks:  78 / 100
+Java:               88 / 100
+Mathematics:        92 / 100
+--------------------------------------
+Total Marks: 433 / 500
+Percentage:  86.6%
+Grade:       A
+Result:      PASS
+======================================
+```
